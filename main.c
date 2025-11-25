@@ -16,6 +16,10 @@ float sub(float a,float b){
     return a-b;
 }
 
+float div(float a,float b){
+    return a/b;
+}
+
 int main(){
     printf("Do not Hello World");
 
