@@ -1,7 +1,12 @@
 #include<stdio.h>
 
+int add(int a,int b){
+    return a+b;
+}
+
+
 int main(){
     printf("Do not Hello World");
-
+    
     return 0;
 }
